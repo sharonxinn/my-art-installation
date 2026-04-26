@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  background-color: #000;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+#webgl-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+}
+
+#webcam {
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#skeleton-monitor {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 224px;
+  height: 126px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(3, 6, 14, 0.5);
+  backdrop-filter: blur(2px);
+  z-index: 5;
+}
